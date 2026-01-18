@@ -1,0 +1,37 @@
+cat > configs/default.yaml << 'EOF'
+project:
+  name: "Explainable GNN for Inflammatory Pathway Analysis"
+  description: "Causal modeling of TNF and JAK-STAT pathway crosstalk using PPI networks"
+
+data:
+  ppi_network:
+    source: "STRING"  # or BioGRID, IntAct
+    confidence_threshold: 0.7
+    organisms: ["9606"]  # Human
+  pathways:
+    sources: ["KEGG", "Reactome"]
+    include: ["TNF", "JAK-STAT", "NF-kB"]
+  biomarkers:
+    inflammatory_cytokines: ["TNF", "IL6", "IL1B", "IFNG"]
+    
+model:
+  type: "GraphSAGE"  # or GAT, GCN
+  layers: [256, 128, 64]
+  dropout: 0.3
+  activation: "ReLU"
+  
+training:
+  epochs: 200
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 1e-5
+  patience: 20
+  
+explainability:
+  methods: ["GNNExplainer", "SA", "GradCAM"]
+  n_samples: 100
+  
+reproducibility:
+  seed: 42
+  deterministic: true
+EOF

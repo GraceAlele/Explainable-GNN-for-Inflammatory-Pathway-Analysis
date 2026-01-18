@@ -1,0 +1,48 @@
+# Core ML/DL
+torch
+torchvision
+torchtext
+torch-geometric
+torch-scatter
+torch-sparse
+dgl  # Alternative to PyG
+
+# Data processing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Biological data handling
+biopython
+networkx
+pypath  # For PPI networks
+mygene  # Gene annotation
+
+# Visualization
+matplotlib
+seaborn
+plotly
+igraph
+
+# Explainability
+captum
+shap
+graphviz
+
+# Reproducibility
+pytorch-lightning  # Optional but recommended
+wandb  # Experiment tracking
+mlflow
+
+# Utilities
+tqdm
+jupyter
+ipython
+black  # Code formatting
+pylint
+pre-commit
+
+
+# For PyTorch Geometric, you might need specific installs:
+# pip install torch-scatter torch-sparse torch-cluster torch-spline-conv -f https://data.pyg.org/whl/torch-2.0.0+cpu.html
