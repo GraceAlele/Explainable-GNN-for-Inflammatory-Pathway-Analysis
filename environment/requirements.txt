@@ -1,7 +1,7 @@
 # Core ML/DL
 torch
-torchvision
-torchtext
+torch-spline-conv
+torch-cluster
 torch-geometric
 torch-scatter
 torch-sparse
